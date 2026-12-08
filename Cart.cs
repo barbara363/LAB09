@@ -15,12 +15,12 @@ namespace LAB09
         {
             if (p == null)
             {
-                Console.WriteLine("Ошибка: Товар не может быть null.");
+                Console.WriteLine("Ошибка: Товар не может быть пустым.");
                 return;
             }
             if (products.Count >= MaxAmount)
             {
-                Console.WriteLine($"Ошибка: Корзина заполнена (максимум {MaxAmount} товаров).");
+                Console.WriteLine($"Ошибка: Корзина заполнена.");
                 return;
             }
             products.Add(p);

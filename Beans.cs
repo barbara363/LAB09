@@ -15,12 +15,13 @@
             if (Organic)
             {
                 if (QuantityKg >= 3) return 10;
-                if (QuantityKg >= 2) return 5;
+                if (QuantityKg < 3) return 5;
                 return 0;
             }
             else
             {
-                if (QuantityKg >= 3) return 5;
+                if (QuantityKg >= 3) return 15;
+                if (QuantityKg < 3) return 10;
                 return 0;
             }
         }
